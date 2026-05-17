@@ -1,0 +1,4 @@
+IT211-Session02-Ex01
+Phần 1:
+	- Vì products là một List<Product> nên khi gọi products.toString thì java sẽ gọi phương thức toString() mặc định của List và của từng object Product.
+Trong khi Product không override toString() nên kết quả trả về sẽ có dạng một chuỗi không đúng chuẩn JSON
